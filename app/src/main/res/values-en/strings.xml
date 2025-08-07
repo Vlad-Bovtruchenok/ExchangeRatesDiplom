@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExchangeRates</string>
+    <string name="title_rates">Rates</string>
+    <string name="title_favorites">Favorites</string>
+    <string name="title_converter">Converter</string>
+    <string name="amount_to_convert">Amount to convert</string>
+    <string name="from">From</string>
+    <string name="to">To</string>
+    <string name="result">Result</string>
+    <string name="share">Share</string>
+    <string name="delete_favorites">Remove from favorites</string>
+    <string name="rates_from_favorites">Course from my favorites</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="current_rate">Current rate</string>
+</resources>

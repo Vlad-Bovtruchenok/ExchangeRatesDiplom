@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_rates"
+        android:icon="@drawable/free_icon_font_menu_burger_3917762"
+        android:title="@string/title_rates" />
+
+    <item
+        android:id="@+id/navigation_favorites"
+        android:icon="@drawable/free_icon_font_star_3916582"
+        android:title="@string/title_favorites" />
+
+    <item
+        android:id="@+id/navigation_converter"
+        android:icon="@drawable/free_icon_font_refresh_3917293"
+        android:title="@string/title_converter" />
+
+</menu>

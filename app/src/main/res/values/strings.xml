@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ExchangeRates</string>
+    <string name="title_rates">Курсы</string>
+    <string name="title_favorites">Избранное</string>
+    <string name="title_converter">Конвертер</string>
+    <string name="amount_to_convert">Сумма для конвертации</string>
+    <string name="from">Из</string>
+    <string name="to">В</string>
+    <string name="result">Результат</string>
+    <string name="share">Поделиться</string>
+    <string name="delete_favorites">Удалить из избранного</string>
+    <string name="rates_from_favorites">Курс из моего избранного</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="current_rate">Текущий курс</string>
+</resources>

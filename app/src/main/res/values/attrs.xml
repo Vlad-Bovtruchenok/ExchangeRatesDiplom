@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Атрибуты для BottomNavigationView -->
+    <attr name="bottomNavBackground" format="color" />
+    <attr name="bottomNavItemColorSelected" format="color" />
+    <attr name="bottomNavItemColorUnselected" format="color" />
+
+    <attr name="toolBarBackground" format="color" />
+</resources>
